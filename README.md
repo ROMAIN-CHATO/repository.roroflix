@@ -1,2 +1,17 @@
 # repository.roroflix
-Depot kodi roroflix
+
+Dépôt public de distribution RoroFlix pour Kodi Omega (21). Le développement du skin est séparé. Aucun skin n’est publié à ce stade.
+
+## Installation
+
+Activer GitHub Pages depuis la branche `main`, dossier racine. Après déploiement, télécharger `repository.roroflix-1.0.0.zip` depuis la page de distribution et l’installer dans Kodi via le gestionnaire d’extensions.
+
+## Publication
+
+Seules les versions approuvées sont ajoutées. Les paquets doivent avoir un dossier racine identique à leur identifiant Kodi et un manifeste valide. Placer chaque ZIP dans le dossier de son identifiant ; copier les ressources déclarées ; ajouter le manifeste au catalogue `addons.xml`, puis recalculer `addons.xml.md5`. Ne pas publier de secrets ni de versions de test non approuvées. Le catalogue ne contient actuellement que l’extension de dépôt elle-même.
+
+La licence du skin dérivé d’Arctic Horizon 2 reste CC BY-NC-SA 4.0, avec attribution à jurialmunkey ; vérifier les licences des ressources tierces avant distribution. Ce dépôt ne contient pas le code du skin original. La licence du code original du dépôt de distribution sera définie séparément.
+
+## Contrôle
+
+Les fichiers sont servis en HTTPS. GitHub Pages ne garantissant pas l’en-tête de hash demandé par Kodi, ce mécanisme facultatif est désactivé ; une empreinte SHA-256 du ZIP est fournie pour vérification manuelle. Le fichier MD5 du catalogue sert à signaler les changements, pas à signer les paquets.
