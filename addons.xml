@@ -19,7 +19,7 @@
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
-<addon id="skin.roroflix" name="RoroFlix" provider-name="ROMAIN-CHATO (original: jurialmunkey)" version="0.1.0">
+<addon id="skin.roroflix" name="RoroFlix" provider-name="ROMAIN-CHATO (original: jurialmunkey)" version="0.2.0">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="script.skinshortcuts" version="0.4.0" />
