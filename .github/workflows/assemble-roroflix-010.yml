@@ -1,0 +1,30 @@
+name: Reconstituer le paquet de test RoroFlix
+on:
+  push:
+    branches:
+      - 'publication/roroflix-0.1.0'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier et assembler le ZIP approuvé
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p skin.roroflix
+          cat .publication-parts/part-* > skin.roroflix/skin.roroflix-0.1.0.zip
+          echo 'e939366981ec21b1d1b11f0ff51246d115b7316e2df717e40bb4276d4384b192  skin.roroflix/skin.roroflix-0.1.0.zip' | sha256sum -c -
+          unzip -tq skin.roroflix/skin.roroflix-0.1.0.zip
+          for name in addon.xml icon.png fanart.jpg; do
+            unzip -p skin.roroflix/skin.roroflix-0.1.0.zip "skin.roroflix/$name" > "skin.roroflix/$name"
+          done
+          (cd skin.roroflix && sha256sum skin.roroflix-0.1.0.zip > skin.roroflix-0.1.0.zip.sha256)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skin.roroflix
+          git rm -r .publication-parts
+          git commit -m "Reconstituer et vérifier le paquet RoroFlix 0.1.0"
+          git push origin HEAD:publication/roroflix-0.1.0
