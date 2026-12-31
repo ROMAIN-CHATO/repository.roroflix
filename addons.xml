@@ -19,4 +19,33 @@
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
+<addon id="skin.roroflix" name="RoroFlix" provider-name="ROMAIN-CHATO (original: jurialmunkey)" version="0.1.0">
+    <requires>
+        <import addon="xbmc.gui" version="5.17.0" />
+        <import addon="script.skinshortcuts" version="0.4.0" />
+        <import addon="script.skinvariables" version="1.0.0" />
+        <import addon="script.texturemaker" version="0.2.8" />
+        <import addon="plugin.video.themoviedb.helper" version="5.1.11~nexus" />
+        <import addon="resource.images.weathericons.white" version="0.0.1" />
+        <import addon="resource.images.studios.coloured" version="0.0.1" />
+        <import addon="resource.font.robotocjksc" version="0.0.1" />
+    </requires>
+    <extension debugging="false" defaultthemename="Textures.xbt" effectslowdown="1" point="xbmc.gui.skin">
+        <res aspect="16:9" default="true" folder="1080i" height="1080" width="1920" />
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Minimal. Classic. Gradients. Widgets.</summary>
+        <summary lang="fr_FR">RoroFlix pour Kodi Omega</summary>
+        <description lang="fr_FR">Adaptation indépendante d’Arctic Horizon 2 de jurialmunkey.</description>
+        <description lang="en">RoroFlix, based on Arctic Horizon 2 by jurialmunkey</description>
+        <platform>all</platform>
+        <license>Creative Commons Attribution Non-Commercial Share-Alike 4.0</license>
+        <forum />
+        <source>https://github.com/ROMAIN-CHATO/skin.roroflix</source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
 </addons>
