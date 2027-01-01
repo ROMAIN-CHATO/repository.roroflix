@@ -1,6 +1,6 @@
 # repository.roroflix
 
-Dépôt public de distribution RoroFlix pour Kodi Omega (21). Le développement du skin est séparé. Version de test approuvée : RoroFlix 0.3.0, à vérifier sur Kodi 21.2.
+Dépôt public de distribution RoroFlix pour Kodi Omega (21). Le développement du skin est séparé. Version de test approuvée : RoroFlix 0.9.1, à vérifier sur Kodi 21.2 (Freebox). La version 0.3.0 est conservée pour retour arrière.
 
 ## Installation
 
@@ -8,7 +8,7 @@ Activer GitHub Pages depuis la branche `main`, dossier racine. Après déploieme
 
 ## Publication
 
-Seules les versions approuvées sont ajoutées. Les paquets doivent avoir un dossier racine identique à leur identifiant Kodi et un manifeste valide. Placer chaque ZIP dans le dossier de son identifiant ; copier les ressources déclarées ; ajouter le manifeste au catalogue `addons.xml`, puis recalculer `addons-checksum.txt` (MD5 du catalogue, avec fin de ligne) et `addons.xml.md5` pour les installations anciennes. Mettre aussi à jour le ZIP d'installation à la racine et son lien dans `index.html`. Ne pas publier de secrets ni de versions de test non approuvées. Le catalogue contient le dépôt 1.0.1 et le skin de test 0.3.0.
+Seules les versions approuvées sont ajoutées. Les paquets doivent avoir un dossier racine identique à leur identifiant Kodi et un manifeste valide. Placer chaque ZIP dans le dossier de son identifiant ; copier les ressources déclarées ; ajouter le manifeste au catalogue `addons.xml`, puis recalculer `addons-checksum.txt` (MD5 du catalogue, avec fin de ligne) et `addons.xml.md5` pour les installations anciennes. Mettre aussi à jour le ZIP d'installation à la racine et son lien dans `index.html`. Ne pas publier de secrets ni de versions de test non approuvées. Le catalogue contient le dépôt 1.0.1 et le skin de test 0.9.1.
 
 La licence du skin dérivé d’Arctic Horizon 2 reste CC BY-NC-SA 4.0, avec attribution à jurialmunkey ; vérifier les licences des ressources tierces avant distribution. Le paquet distribué contient le skin dérivé, sa licence et les crédits. La licence du code original du dépôt de distribution sera définie séparément.
 

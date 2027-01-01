@@ -19,7 +19,7 @@
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
-<addon id="skin.roroflix" name="RoroFlix" provider-name="ROMAIN-CHATO (original: jurialmunkey)" version="0.3.0">
+<addon id="skin.roroflix" name="RoroFlix" provider-name="ROMAIN-CHATO (original: jurialmunkey)" version="0.9.1">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="script.skinshortcuts" version="0.4.0" />
@@ -34,9 +34,9 @@
         <res aspect="16:9" default="true" folder="1080i" height="1080" width="1920" />
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en">Minimal. Classic. Gradients. Widgets.</summary>
+        <summary lang="en">RoroFlix — home cinema for Kodi</summary>
         <summary lang="fr_FR">RoroFlix pour Kodi Omega</summary>
-        <description lang="fr_FR">Adaptation indépendante d’Arctic Horizon 2 de jurialmunkey.</description>
+        <description lang="fr_FR">Interface cinéma RoroFlix pour Kodi Omega, développée sur une base technique Arctic Horizon 2 de jurialmunkey.</description>
         <description lang="en">RoroFlix, based on Arctic Horizon 2 by jurialmunkey</description>
         <platform>all</platform>
         <license>Creative Commons Attribution Non-Commercial Share-Alike 4.0</license>
